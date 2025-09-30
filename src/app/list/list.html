@@ -1,0 +1,7 @@
+<ul>
+    @if(nameList1.length < 1) {
+        <li>No names available</li>
+    } @else {
+        <li *ngFor="let name of nameList1">{{name}}</li>
+    }
+</ul>
